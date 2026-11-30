@@ -1,0 +1,97 @@
+[
+  {
+    "id": "TC-01",
+    "topic": "College Python Workshop",
+    "title": "Hands-on Data Science & Python Bootcamp",
+    "passage": "St. Xavier's Institute of Engineering held a 3-day intensive Python programming workshop from October 12 to October 14, 2024, in its central auditorium. Organized by the Department of Computer Science in collaboration with PyData Global, the workshop attracted 145 undergraduate students across disciplines. Lead instructor Dr. Ananya Sharma introduced core Python syntax, pandas for data manipulation, and matplotlib for scientific visualization. Participants completed two practical assignments, including analyzing real-world climate datasets and building a rainfall prediction baseline model. The college provided high-performance lab workstations, and 92% of attendees received a verified certificate of completion on the final afternoon after submitting their mini-capstone projects.",
+    "reference_facts": [
+      "St. Xavier's Institute of Engineering hosted a 3-day Python workshop from Oct 12 to Oct 14, 2024.",
+      "Organized by the CS Department with PyData Global for 145 undergraduate attendees.",
+      "Led by Dr. Ananya Sharma, covering Python syntax, pandas, and matplotlib visualization.",
+      "Students built practical projects including a climate dataset analysis and rainfall baseline model.",
+      "92% of participants earned verified completion certificates on the final afternoon."
+    ],
+    "expected_key_points": [
+      "Event dates: October 12-14, 2024 at St. Xavier's Institute",
+      "Key topics: Python, pandas, and matplotlib",
+      "Instructor: Dr. Ananya Sharma",
+      "Outcome: 145 attendees, 92% completion rate with mini-capstones"
+    ]
+  },
+  {
+    "id": "TC-02",
+    "topic": "Community Cleanliness Programme",
+    "title": "Green Neighborhoods Cleanliness & Waste Segregation Drive",
+    "passage": "On Sunday, September 15, 2024, the Green Hills Resident Welfare Association organized a neighborhood cleanliness and recycling initiative named 'Clean Streets, Clean Future'. Over 210 neighborhood volunteers, including families and local school students, gathered at Municipal Park at 6:30 AM. Equipped with reusable gloves, biodegradable bags, and grabbers donated by EcoClean Tech, the teams cleared approximately 1.4 metric tons of mixed debris, plastics, and discarded construction gravel from a 3.2-kilometer corridor along Lakeview Boulevard. The municipal corporation partnered with the initiative to collect separated dry recyclables and wet compostable biomass. In addition, six neighborhood compost bins were inaugurated to process kitchen organic waste locally.",
+    "reference_facts": [
+      "Organized on Sunday, Sept 15, 2024 by Green Hills Resident Welfare Association.",
+      "210+ volunteers gathered at Municipal Park at 6:30 AM for 'Clean Streets, Clean Future'.",
+      "Cleared 1.4 metric tons of debris and plastics across a 3.2 km stretch of Lakeview Boulevard.",
+      "Supplies were donated by EcoClean Tech, with municipal partnership for segregated waste collection.",
+      "Inaugurated six neighborhood compost bins for processing kitchen organic waste."
+    ],
+    "expected_key_points": [
+      "Event date: September 15, 2024; organized by Green Hills RWA",
+      "Scale: 210 volunteers cleaned a 3.2 km stretch along Lakeview Boulevard",
+      "Impact: 1.4 metric tons of debris collected with municipal recycling coordination",
+      "Sustainable addition: Six local organic compost bins launched"
+    ]
+  },
+  {
+    "id": "TC-03",
+    "topic": "Renewable Energy Awareness Event",
+    "title": "Solar & Wind Transition Community Expo 2024",
+    "passage": "The Midwest Clean Energy Alliance hosted the 2024 Renewable Energy Awareness Expo at the Riverfront Convention Center on November 8, 2024. Over 650 municipal officials, residential homeowners, and small business operators attended the single-day summit. Keynote speaker Marcus Vance, Senior Grid Strategist at Apex Renewables, revealed that rooftop solar installations had lowered household utility costs across the county by an average of 34% over the prior twelve months. The expo featured live demonstrations of micro-inverters, residential battery backup units (10 kWh capacity), and community solar subscription models that allow renters to purchase solar shares without rooftop access. The alliance also offered free rooftop solar feasibility assessments to 180 registered property owners.",
+    "reference_facts": [
+      "Hosted on November 8, 2024 by Midwest Clean Energy Alliance at Riverfront Convention Center.",
+      "Over 650 homeowners, municipal representatives, and small business owners attended.",
+      "Keynote speaker Marcus Vance reported rooftop solar cut county household utility costs by 34%.",
+      "Showcased micro-inverters, 10 kWh home battery backups, and renter-friendly community solar subscriptions.",
+      "Offered free rooftop solar feasibility assessments to 180 registered property owners."
+    ],
+    "expected_key_points": [
+      "Event: Renewable Energy Awareness Expo on November 8, 2024",
+      "Attendance: 650+ attendees at Riverfront Convention Center",
+      "Key finding: 34% reduction in household utility costs via solar adoption",
+      "Offerings: Technology demos (batteries, community solar) and 180 free feasibility assessments"
+    ]
+  },
+  {
+    "id": "TC-04",
+    "topic": "Online Education Programme",
+    "title": "Global Digital Literacy & Upskilling Initiative",
+    "passage": "In March 2024, the Horizon Learning Foundation launched 'CodeForTomorrow', an asynchronous online education programme targeting career-switching professionals and underserved learners in non-metropolitan towns. The curriculum encompasses 12 weeks of self-paced coursework in web fundamentals, relational SQL databases, and modern cloud deployment, accompanied by weekly live code reviews with industry mentors from major tech firms. During its inaugural cohort, 1,280 students enrolled across 14 countries. Program data published at the end of the semester showed a 78% retention rate, well above the industry average of 15% for free online open courses. Furthermore, 310 graduates secured junior software developer internships or freelance contracts within ninety days of graduation.",
+    "reference_facts": [
+      "Horizon Learning Foundation launched 'CodeForTomorrow' in March 2024 for non-metro learners.",
+      "Features a 12-week self-paced syllabus in web fundamentals, SQL, cloud deployment, and mentor reviews.",
+      "Inaugural cohort enrolled 1,280 students across 14 different countries.",
+      "Achieved a 78% retention rate, significantly surpassing typical online open course benchmarks.",
+      "310 graduates landed junior developer internships or freelance contracts within 90 days."
+    ],
+    "expected_key_points": [
+      "Programme: CodeForTomorrow by Horizon Learning Foundation (launched March 2024)",
+      "Structure: 12-week online curriculum with industry mentorship",
+      "Participation: 1,280 students across 14 countries with 78% completion/retention",
+      "Career outcome: 310 junior tech roles secured within 90 days"
+    ]
+  },
+  {
+    "id": "TC-05",
+    "topic": "Small Business Product Launch",
+    "title": "Artisan Harvest Launches Cold-Pressed Herbal Elixirs",
+    "passage": "Artisan Harvest Organics, a family-owned craft beverage startup based in Portland, Oregon, officially unveiled its flagship wellness line, 'Botanical Brews', on August 22, 2024. The brand introduced three distinct flavors: Ginger Turmeric Vitality, Lavender Chamomile Calm, and Hibiscus Rose Glow, all brewed using regenerative single-origin herbs, zero refined sugars, and eco-certified compostable glass bottles. Distributed initially through 45 local specialty grocery outlets and an online direct-to-consumer store, the launch batch of 15,000 bottles sold out within 72 hours. Founder Elena Rostova announced that 5% of net launch revenues would be donated to the Oregon Organic Farmers Coalition to support regional soil remediation research.",
+    "reference_facts": [
+      "Artisan Harvest Organics launched 'Botanical Brews' in Portland, Oregon on August 22, 2024.",
+      "Debuted three flavors: Ginger Turmeric Vitality, Lavender Chamomile Calm, and Hibiscus Rose Glow.",
+      "Beverages utilize regenerative herbs, zero refined sugar, and compostable glass packaging.",
+      "Distributed across 45 specialty stores and online, selling out initial 15,000-bottle batch in 72 hours.",
+      "Founder Elena Rostova pledged 5% of launch profits to the Oregon Organic Farmers Coalition."
+    ],
+    "expected_key_points": [
+      "Startup: Artisan Harvest Organics in Portland, OR (launched August 22, 2024)",
+      "Product: Botanical Brews (3 organic herbal flavors with zero refined sugar)",
+      "Market reception: 15,000 bottles sold out in 72 hours across 45 stores and online DTC",
+      "Social commitment: 5% of net revenues donated to regional organic farming research"
+    ]
+  }
+]
